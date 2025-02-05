@@ -27,7 +27,7 @@ const Footer = () => {
 							<AiFillLinkedin />
 						</a>
 						<a
-							href="https://www.instagram.com/harunpasuli24/"
+							href="https://www.instagram.com/harun_hp24/"
 							className="text-3xl"
 						>
 							<AiFillInstagram />
